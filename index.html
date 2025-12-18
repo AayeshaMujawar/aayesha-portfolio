@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aayesha Mahibub Mujawar | Data Analyst</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  font-family:'Poppins',sans-serif;
+  background:#050510;
+  color:#ffffff;
+  overflow-x:hidden;
+}
+
+/* ANIMATED COLOR BACKGROUND */
+.bg{
+  position:fixed;
+  inset:0;
+  background:linear-gradient(120deg,#6366f1,#22d3ee,#34d399,#a78bfa);
+  background-size:400% 400%;
+  animation:move 10s ease infinite;
+  z-index:-2;
+}
+@keyframes move{
+  0%{background-position:0% 50%}
+  50%{background-position:100% 50%}
+  100%{background-position:0% 50%}
+}
+
+.overlay{
+  position:fixed;
+  inset:0;
+  background:rgba(5,5,16,.7);
+  z-index:-1;
+}
+
+/* HERO */
+.hero{
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:40px;
+}
+.hero-box{
+  max-width:1000px;
+  padding:90px 70px;
+  border-radius:40px;
+  background:rgba(255,255,255,.12);
+  backdrop-filter:blur(18px);
+  box-shadow:0 60px 120px rgba(0,0,0,.6);
+}
+.hero h1{
+  font-size:4.6rem;
+  font-weight:800;
+  line-height:1.1;
+}
+.hero h1 span{
+  background:linear-gradient(90deg,#ffecd2,#fcb69f,#a1ffce,#faffd1);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+.hero p{
+  margin-top:25px;
+  font-size:1.35rem;
+  opacity:.95;
+}
+.hero .links a{
+  display:inline-block;
+  margin:35px 14px 0;
+  padding:16px 42px;
+  border-radius:999px;
+  background:linear-gradient(90deg,#43e97b,#38f9d7);
+  color:#020617;
+  font-weight:700;
+  text-decoration:none;
+  transition:.3s;
+}
+.hero .links a:hover{transform:scale(1.08)}
+
+/* SIMPLE NEXT SECTION */
+section{max-width:1100px;margin:auto;padding:120px 30px}
+h2{text-align:center;font-size:2.8rem;margin-bottom:60px}
+
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:40px;
+}
+.card{
+  padding:40px;
+  border-radius:28px;
+  background:rgba(255,255,255,.10);
+  backdrop-filter:blur(14px);
+  transition:.4s;
+}
+.card:hover{transform:translateY(-14px) scale(1.02)}
+.card h3{color:#fde68a;margin-bottom:15px;font-size:1.4rem}
+.card p{opacity:.9;line-height:1.7}
+.card a{display:inline-block;margin-top:20px;color:#86efac;text-decoration:none;font-weight:600}
+
+footer{text-align:center;padding:50px 20px;opacity:.7}
+</style>
+</head>
+<body>
+
+<div class="bg"></div>
+<div class="overlay"></div>
+
+<section class="hero">
+  <div class="hero-box">
+    <h1>Aayesha <span>Mahibub Mujawar</span></h1>
+    <p>Data Analyst crafting insights with Python, SQL, Power BI & Excel</p>
+    <div class="links">
+      <a href="https://github.com/AayeshaMujawar" target="_blank">GitHub</a>
+      <a href="https://linkedin.com/in/aayesha-mujawar-6509b3281" target="_blank">LinkedIn</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Core Skills</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Python & Automation</h3>
+      <p>Using Pandas, NumPy and core Python to clean data, automate reports and build analysis workflows.</p>
+    </div>
+    <div class="card">
+      <h3>SQL & Databases</h3>
+      <p>Writing optimized MySQL queries, joins and subqueries to extract meaningful business insights.</p>
+    </div>
+    <div class="card">
+      <h3>Data Visualization</h3>
+      <p>Designing interactive dashboards using Power BI, Tableau and Python libraries.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Featured Projects</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Power BI Dashboards</h3>
+      <p>Created KPI‑driven dashboards with slicers, DAX measures and real‑world datasets.</p>
+      <a href="https://github.com/AayeshaMujawar" target="_blank">View on GitHub →</a>
+    </div>
+    <div class="card">
+      <h3>Finance Management System</h3>
+      <p>Python‑based system to track income, expenses and generate summary reports.</p>
+      <a href="https://github.com/AayeshaMujawar" target="_blank">View on GitHub →</a>
+    </div>
+    <div class="card">
+      <h3>Automated Email Sender</h3>
+      <p>Built an automated email tool using Python & SMTP for personalized communication.</p>
+      <a href="https://github.com/AayeshaMujawar" target="_blank">View on GitHub →</a>
+    </div>
+  </div>
+</section>
+
+<footer>© 2025 Aayesha Mahibub Mujawar</footer>
+
+</body>
+</html>
